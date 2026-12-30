@@ -139,7 +139,6 @@ dependencies {
     modCompileOnly 'com.google.code.findbugs:jsr305:3.0.2'
     annotationProcessor 'com.google.code.findbugs:jsr305:3.0.2'
 
-    // Bat lai simplebedrockmodel (da co enableDependencyInterfaceInjection = false bao ve)
     modImplementation(include("libs:simplebedrockmodel-fabric:2.6.4+mc1.21.1"))
     implementation("com.maydaymemory:mae:1.1.4") {
         exclude group: 'com.google.code.findbugs', module: 'jsr305'
@@ -159,7 +158,6 @@ dependencies {
         exclude group: 'org.apache.commons', module: 'commons-lang3'
     }
 
-    // Bat lai toan bo modCompileOnly
     modCompileOnly("mezz.jei:jei-1.21.1-common-api:${jei_version}")
     modCompileOnly("mezz.jei:jei-1.21.1-fabric-api:${jei_version}")
     modCompileOnly("dev.emi:emi-fabric:1.1.24+1.21.1:api")
