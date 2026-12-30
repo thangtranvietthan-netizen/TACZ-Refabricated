@@ -70,7 +70,7 @@ repositories {
         }
     }
     maven {
-        url "https://latvian.dev"
+        url = "https://latvian.dev"
         content {
             includeGroup "dev.latvian.mods"
             includeGroup "dev.latvian.apps"
