@@ -137,7 +137,7 @@ dependencies {
     annotationProcessor 'com.google.code.findbugs:jsr305:3.0.2'
 
     // Thu vien model noi bo (file jar trong thu muc libs)
-    modImplementation(include("libs:simplebedrockmodel-fabric:2.6.4+mc1.21.1"))
+    //modImplementation(include("libs:simplebedrockmodel-fabric:2.6.4+mc1.21.1"))
     implementation("com.maydaymemory:mae:1.1.4") {
         exclude group: 'com.google.code.findbugs', module: 'jsr305'
         exclude group: 'it.unimi.dsi', module: 'fastutil'
